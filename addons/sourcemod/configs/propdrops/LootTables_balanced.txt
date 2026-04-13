@@ -1,0 +1,32 @@
+LootTables
+{
+	"wood_crate"
+	{
+		""			"7"
+		"weapon_knife"		"2"
+		"weapon_volcanic"	"1"
+		"weapon_deringer"	"1"
+		"weapon_dynamite"	"1"
+		"weapon_coltnavy"	"1"
+		"weapon_axe"		"1"
+		"weapon_remington_army"	"0.5"
+		"weapon_sawedoff_shotgun"	"0.5"
+		"weapon_dynamite_black	"0.1"
+		"weapon_schofield"	"0.1"
+		"weapon_peacemaker"	"0.05"
+		"weapon_machete"	"0.02"
+		"weapon_walker"		"0.01"
+	}
+	"FurnitureDresser"
+	{
+		""			"5"
+		"weapon_maresleg"	"1"
+		"weapon_carbine"	"1"
+		"weapon_bow"		"1"
+		"weapon_henryrifle"	"0.8"
+		"weapon_bow_black"	"0.1"
+		"weapon_spencer"	"0.1"
+		"weapon_coachgun"	"0.1"
+		"weapon_sharps"		"0.02"
+	}
+}

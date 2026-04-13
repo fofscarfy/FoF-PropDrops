@@ -1,0 +1,7 @@
+LootTables
+{
+    "models"
+    {
+        "weapon_ghostgun"           "1.0"
+    }
+}

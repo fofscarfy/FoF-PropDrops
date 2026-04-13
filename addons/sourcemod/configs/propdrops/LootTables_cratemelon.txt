@@ -1,0 +1,18 @@
+LootTables
+{
+	"watermelon"
+	{
+		""			"0.5"
+		"weapon_ghostgun"	"0.5"
+	}
+	"wood_crate"
+	{
+		""			"0.5"
+		"weapon_maresleg"	"0.5"
+	}
+	"FurnitureDresser"
+	{
+		""			"0.5"
+		"weapon_coachgun"	"0.5"
+	}
+}

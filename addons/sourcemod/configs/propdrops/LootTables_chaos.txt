@@ -1,0 +1,33 @@
+LootTables
+{
+    "models"
+    {
+        "weapon_knife"              "1.0"
+        "weapon_hammerless"         "1.0"
+        "weapon_deringer"           "1.0"
+        "weapon_whiskey"            "1.0"
+        "weapon_axe"                "1.0"
+        "weapon_bow"                "1.0"
+        "weapon_volcanic"           "1.0"
+        "weapon_coltnavy"           "1.0"
+        "weapon_dynamite"           "1.0"
+        "weapon_remington_army"     "1.0"
+        "weapon_maresleg"           "1.0"
+        "weapon_carbine"            "1.0"
+        "weapon_sawedoff_shotgun"   "1.0"
+        "weapon_schofield"          "1.0"
+        "weapon_henryrifle"         "1.0"
+        "weapon_dynamite_black"     "1.0"
+        "weapon_coachgun"           "1.0"
+        "weapon_peacemaker"         "1.0"
+        "weapon_bow_black"          "1.0"
+        "weapon_spencer"            "1.0"
+        "weapon_machete"            "1.0"
+        "weapon_dynamite_belt"      "1.0"
+        "weapon_walker"             "1.0"
+        "weapon_sharps"             "1.0"
+        "weapon_shotgun"            "1.0"
+        "weapon_ghostgun"           "1.0"
+        "weapon_xbow"               "1.0"
+    }
+}

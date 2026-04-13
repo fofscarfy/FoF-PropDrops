@@ -1,0 +1,8 @@
+LootTables
+{
+	"watermelon"
+	{
+		""			"0.5"
+		"weapon_ghostgun"	"0.5"
+	}
+}
